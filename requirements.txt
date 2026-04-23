@@ -1,0 +1,1 @@
+# Aucune dépendance externe — modules Python natifs uniquement
